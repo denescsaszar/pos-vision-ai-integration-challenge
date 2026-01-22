@@ -11,3 +11,4 @@ This repository describes a fictional project to integrate a vision AI system in
 ## Goal
 
 The goal is to demonstrate a realistic end-to-end documentation of how a vision AI solution can be integrated with a modern POS system (e.g. with open HTTP APIs similar to German POS providers) and a payment terminal (e.g. using a terminal API) – including project approach and success metrics.
+# pos-vision-ai-integration-challenge
